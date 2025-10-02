@@ -1,0 +1,13 @@
+/* HEADER */
+header {
+  width: inherit;
+  clear: both;
+  text-align: center;
+  padding-top: 40px;
+
+  img { max-width: 100%; height: auto; }
+
+  h1 { @include heading(4em, 100, 0, $brand-orange); }
+  h2 { @include heading(2.5em, 900, 0, $white); margin-bottom: 70px; }
+  h3 { @include heading(2em, 400, 0, $grey-mid); margin-bottom: 50px; }
+}

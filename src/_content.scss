@@ -1,0 +1,32 @@
+/* CONTENT */
+#headline {
+  @include box(100%, 0, $brand-orange-2, $white); 
+  height: 130px;                                 
+  text-align: center;
+  margin: 0 auto;
+
+  h1 { @include heading(2.5em, 100, 1em, $white); padding-top: 50px; }
+}
+
+
+#content {
+  @include box($container);    
+  margin: 20px auto;
+
+  h3 { @include heading(2em, 400); color: $grey-mid; }
+
+  #products {
+    @include box((460px / $container) * 100%);
+    float: left;
+
+    img { float: left; margin-right: 20px; }
+    article { margin-bottom: 40px; }
+    h4 { line-height: 1em; }
+  }
+
+  #testimonials {
+    @include box((460px / $container) * 100%);
+    float: right;
+  }
+}
+

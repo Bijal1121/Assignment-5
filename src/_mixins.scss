@@ -1,0 +1,41 @@
+// Handle media queries
+@mixin break($max) {
+  @media screen and (max-width: $max) { @content; }
+}
+
+// Background sprites
+@mixin sprite($file, $x: 0, $y: 0) {
+  background: url(#{$img-path}#{$file}) no-repeat $x $y;
+}
+
+// Generic section/container box
+@mixin box($w: auto, $p: 0, $bg: transparent, $color: inherit) {
+  width: $w;
+  padding: $p;
+  background: $bg;
+  color: $color;
+}
+
+// Headings (h1/h2/h3)
+@mixin heading($size: 2em, $weight: 400, $lh: 1em, $color: inherit) {
+  font-size: $size;
+  font-weight: $weight;
+  line-height: $lh;
+  color: $color;
+}
+
+// Navigation link
+@mixin nav-link($color: $brand-orange, $pad: 0, $hover: $white, $display: inline) {
+  display: $display;
+  padding: $pad;
+  color: $color;
+  text-decoration: none;
+  &:hover { color: $hover; }
+}
+
+// Logo helper
+@mixin logo($file: 'logo.png', $w: 250px, $h: 95px, $x: 0, $y: 0) {
+  @include sprite($file, $x, $y);
+  width: $w;
+  height: $h;
+}
